@@ -1,0 +1,58 @@
+{
+    "name": "gonon/midtrans",
+    "description": "Framework-agnostic PHP SDK for Midtrans.",
+    "homepage": "https://github.com/GononLabs/midtrans",
+    "support": {
+        "issues": "https://github.com/GononLabs/midtrans/issues",
+        "source": "https://github.com/GononLabs/midtrans"
+    },
+    "keywords": [
+        "midtrans",
+        "payment",
+        "sdk",
+        "php",
+        "gateway"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Gonon",
+            "email": "nurfaizfy19@gmail.com"
+        }
+    ],
+    "type": "library",
+    "require": {
+        "php": ">=8.2",
+        "gonon/core": "^1.0",
+        "gonon/http-symfony": "^1.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.13",
+        "phpstan/phpstan": "^1.10",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gonon\\Midtrans\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gonon\\Midtrans\\Testing\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage",
+        "format": "vendor/bin/pint",
+        "analyse": "vendor/bin/phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
